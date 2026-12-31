@@ -1,0 +1,64 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- Entornos virtuales ---
+.venv/
+venv/
+env/
+
+# --- Editor y sistema ---
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# --- Configuración local (datos de clientes y rutas del equipo; la app la regenera) ---
+/last_session.json
+/company_profile.json
+/report_config.json
+/data/branding/
+
+# --- Salidas del programa ---
+/output/
+/salida/
+/Espectro_*.txt
+/Espectro_*.png
+/resumen_espectros.csv
+.~tmp_*
+.etabs_write_probe.tmp
+
+# --- Temporales de Office ---
+~$*
+
+# --- Respaldos y prototipo anterior ---
+/_respaldo_*/
+*.bak
+/2.0 ESPECTRO_E030/
+
+# --- Scripts de depuración ---
+debug_*.py
+
+# --- Notas internas de desarrollo ---
+/AUDITORIA_*.md
+/CAMBIOS_*.md
+
+# --- Módulos sin uso (ningún archivo los importa) ---
+/gui/estilos_graficos.py
+/config/structural_systems.py
+
+# --- Modelos y resultados de ETABS ---
+*.[eE][dD][bB]
+*.[eE]2[kK]
+*.$et
+*.ebk
+
+# --- PDF de normas (el que hay en la raíz es el proyecto de octubre de 2025, no la norma vigente) ---
+/*.pdf

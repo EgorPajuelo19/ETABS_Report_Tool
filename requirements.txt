@@ -1,0 +1,25 @@
+# Versiones con las que se ejecutó la suite de pruebas (Python 3.12, Windows)
+
+# Interfaz
+PyQt6==6.10.0
+
+# Cálculo y datos
+numpy==2.5.5
+pandas==3.0.4
+openpyxl==3.1.5        # no se importa directamente: pandas lo usa para leer data/BD_Zonificacion.xlsx
+shapely==2.1.2
+
+# Gráficos e imágenes
+matplotlib==3.9.3
+pillow==12.3.0
+
+# Reportes
+python-docx==1.1.2
+PyMuPDF==1.25.1        # vista previa fiel del PDF (módulo fitz)
+
+# Windows: API de ETABS, Microsoft Word y captura de ventana
+comtypes==1.4.8
+pywin32==311
+
+# Pruebas
+pytest==9.0.2
